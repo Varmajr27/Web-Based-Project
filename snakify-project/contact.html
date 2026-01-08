@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Snakify</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container header-container">
+        <div class="logo">
+            <i class="fas fa-utensils"></i>
+            <a href="index.html" style="color: inherit; text-decoration: none;"><span>Snakify</span></a>
+        </div>
+
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav id="mainNav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipe.html">Recipes</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline">Login</a>
+            <a href="login.html" class="btn btn-primary">Sign Up</a>
+        </div>
+    </div>
+</header>
+
+<!-- Contact Section -->
+<section class="contact-section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Get in Touch</h2>
+            <p>Have questions, feedback, or suggestions? We'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-container">
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+
+                <p><i class="fas fa-map-marker-alt"></i>University Malaysia Terengganu,Kuala Lumpur, Sabah,Malaysia</p>
+                <p><i class="fas fa-phone"></i> +(60) 13-4567-9999</p>
+                <p><i class="fas fa-envelope"></i> hello@snakify.com</p>
+
+                <div class="contact-socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name :</label>
+                        <input type="text" id="name" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" placeholder="Your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" placeholder="Subject" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+
+                    <p class="form-success" id="successMsg">Message sent successfully! ✅</p>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <i class="fas fa-utensils"></i>
+                    <span>Snakify</span>
+                </div>
+                <p>Snakify is a recipe platform designed specifically for students. We provide easy, affordable, and delicious recipes with step-by-step YouTube tutorials.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipe.html">Recipes</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i>University Malaysia Terengganu,Kuala Lumpur, Sabah,Malaysia</p>
+                <p><i class="fas fa-phone"></i>+(60) 13-4567-9999</p>
+                <p><i class="fas fa-envelope"></i> hello@snakify.com</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2023 Snakify. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>

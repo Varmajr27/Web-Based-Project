@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Snakify</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <a href="index.html" style="color: inherit; text-decoration: none;"><span>Snakify</span></a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipe.html">Recipes</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline active">Login</a>
+                <a href="login.html?signup=true" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="container">
+            <div class="login-container">
+                <div class="login-box" id="loginBox">
+                    <h2>Welcome Back to Snakify</h2>
+                    <p class="login-subtitle">Login to save your favorite recipes and create meal plans</p>
+                    
+                    <form id="loginForm">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="Enter your password" required>
+                        </div>
+                        
+                        <div class="remember-forgot">
+                            <div>
+                                <input type="checkbox" id="remember">
+                                <label for="remember">Remember me</label>
+                            </div>
+                            <a href="#" id="forgotPassword">Forgot password?</a>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary login-btn">Login</button>
+                        
+                        <p class="switch-form">
+                            Don't have an account? <a href="#" id="showSignup">Sign up here</a>
+                        </p>
+                    </form>
+                    
+                    <div class="divider">
+                        <span>Or continue with</span>
+                    </div>
+                    
+                    <div class="social-login">
+                        <div class="social-icons">
+                            <div class="social-icon facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </div>
+                            <div class="social-icon google">
+                                <i class="fab fa-google"></i>
+                                <span>Google</span>
+                            </div>
+                            <div class="social-icon twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="signup-box" id="signupBox" style="display: none;">
+                    <h2>Join Snakify Community</h2>
+                    <p class="login-subtitle">Create an account to save recipes and personalize your experience</p>
+                    
+                    <form id="signupForm">
+                        <div class="form-group">
+                            <label for="signupName">Full Name</label>
+                            <input type="text" id="signupName" placeholder="Enter your full name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="signupEmail">Email Address</label>
+                            <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="signupPassword">Password</label>
+                            <input type="password" id="signupPassword" placeholder="Create a password" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                        </div>
+                        
+                        <div class="terms">
+                            <input type="checkbox" id="terms" required>
+                            <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary login-btn">Create Account</button>
+                        
+                        <p class="switch-form">
+                            Already have an account? <a href="#" id="showLogin">Login here</a>
+                        </p>
+                    </form>
+                </div>
+                
+                <div class="login-features">
+                    <h3>Why Join Snakify?</h3>
+                    <div class="feature">
+                        <i class="fas fa-heart"></i>
+                        <div>
+                            <h4>Save Favorite Recipes</h4>
+                            <p>Bookmark your favorite recipes for quick access</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div>
+                            <h4>Meal Planning</h4>
+                            <p>Plan your weekly meals with our meal planner</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-bell"></i>
+                        <div>
+                            <h4>Personalized Notifications</h4>
+                            <p>Get recipe suggestions based on your preferences</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-comments"></i>
+                        <div>
+                            <h4>Community Access</h4>
+                            <p>Share your recipes and tips with other students</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Snakify</span>
+                    </div>
+                    <p>Snakify is a recipe platform designed specifically for students. We provide easy, affordable, and delicious recipes with step-by-step YouTube tutorials.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipe.html">Recipes</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>University Malaysia Terengganu,Kuala Lumpur, Sabah,Malaysia</p>
+                    <p><i class="fas fa-phone"></i>+(60) 13-4567-9999</p>
+                    <p><i class="fas fa-envelope"></i> hello@snakify.com</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Snakify. All rights reserved. Designed for students, by food lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+</html>

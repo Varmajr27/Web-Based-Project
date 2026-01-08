@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snakify - Easy Recipes for Students</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <span>Snakify</span>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="recipe.html">Recipes</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="login.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Easy Recipes for Busy Students</h1>
+            <p>Find quick, affordable, and delicious recipes for breakfast, lunch, and dinner. All recipes come with step-by-step YouTube tutorials.</p>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search for recipes (e.g., pasta, salad, chicken...)">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meal Categories -->
+    <section class="container">
+        <div class="section-title">
+            <h2>Browse by Meal Type</h2>
+            <p>Find the perfect recipe for any time of day</p>
+        </div>
+        
+        <div class="meal-categories">
+            <div class="category-card" data-category="breakfast">
+                <div class="category-icon">
+                    <i class="fas fa-egg"></i>
+                </div>
+                <h3>Breakfast</h3>
+            </div>
+            
+            <div class="category-card" data-category="lunch">
+                <div class="category-icon">
+                    <i class="fas fa-hamburger"></i>
+                </div>
+                <h3>Lunch</h3>
+            </div>
+            
+            <div class="category-card" data-category="dinner">
+                <div class="category-icon">
+                    <i class="fas fa-drumstick-bite"></i>
+                </div>
+                <h3>Dinner</h3>
+            </div>
+            
+            <div class="category-card" data-category="snacks">
+                <div class="category-icon">
+                    <i class="fas fa-pizza-slice"></i>
+                </div>
+                <h3>Snacks</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipes -->
+    <section class="container">
+        <div class="section-title">
+            <h2>Popular Student Recipes</h2>
+            <p>Quick and easy meals loved by students</p>
+        </div>
+        
+        <div class="recipes-grid" id="recipesGrid">
+            <!-- Recipe cards will be populated by JavaScript -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Snakify</span>
+                    </div>
+                    <p>Snakify is a recipe platform designed specifically for students. We provide easy, affordable, and delicious recipes with step-by-step YouTube tutorials.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipe.html">Recipes</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>University Malaysia Terengganu,Kuala Lumpur, Sabah,Malaysia</p>
+                    <p><i class="fas fa-phone"></i> +(60) 13-4567-9999</p>
+                    <p><i class="fas fa-envelope"></i> hello@snakify.com</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Snakify. All rights reserved. Designed for students, by food lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

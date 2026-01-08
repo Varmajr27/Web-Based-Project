@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Detail - Snakify</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="recipe-detail.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <a href="index.html" style="color: inherit; text-decoration: none;"><span>Snakify</span></a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="recipe.html" class="active">Recipes</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="login.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Recipe Header -->
+    <div class="recipe-header">
+        <div class="container recipe-header-content">
+            <h1 id="recipeTitle">Loading Recipe...</h1>
+            <div class="recipe-breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i>
+                <a href="recipe.html">Recipes</a> <i class="fas fa-chevron-right"></i>
+                <span id="recipeBreadcrumb">Loading...</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Recipe Content -->
+    <div class="container">
+        <div class="recipe-detail">
+            <div class="recipe-main">
+                <!-- YouTube Video -->
+                <div class="recipe-video">
+                    <div class="video-container">
+                        <iframe 
+                            id="recipeVideo"
+                            src="https://www.youtube.com/embed/MW8l4o5sHlE" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+                
+                <!-- Recipe Info Cards -->
+                <div class="recipe-info">
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>Prep Time</h4>
+                        <p id="prepTime">-</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-fire"></i>
+                        <h4>Cook Time</h4>
+                        <p id="cookTime">-</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-user-friends"></i>
+                        <h4>Servings</h4>
+                        <p id="servings">-</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h4>Difficulty</h4>
+                        <p id="difficulty">-</p>
+                    </div>
+                </div>
+                
+                <!-- Ingredients -->
+                <div class="ingredients">
+                    <h3><i class="fas fa-list"></i> Ingredients</h3>
+                    <ul id="ingredientsList">
+                        <!-- Ingredients will be loaded here -->
+                    </ul>
+                </div>
+                
+                <!-- Instructions -->
+                <div class="instructions">
+                    <h3><i class="fas fa-tasks"></i> Instructions</h3>
+                    <ol id="instructionsList">
+                        <!-- Instructions will be loaded here -->
+                    </ol>
+                </div>
+            </div>
+            
+            <!-- Sidebar -->
+            <div class="recipe-sidebar">
+                <h3>Related Recipes</h3>
+                <div class="related-recipes" id="relatedRecipes">
+                    <!-- Related recipes will be loaded here -->
+                </div>
+                
+                <div class="nutrition-info">
+                    <h3>Nutrition Facts</h3>
+                    <div class="nutrition-item">
+                        <span>Calories</span>
+                        <span>450 kcal</span>
+                    </div>
+                    <div class="nutrition-item">
+                        <span>Carbs</span>
+                        <span>65g</span>
+                    </div>
+                    <div class="nutrition-item">
+                        <span>Protein</span>
+                        <span>15g</span>
+                    </div>
+                    <div class="nutrition-item">
+                        <span>Fat</span>
+                        <span>12g</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>Snakify</span>
+                    </div>
+                    <p>Snakify is a recipe platform designed specifically for students. We provide easy, affordable, and delicious recipes with step-by-step YouTube tutorials.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="recipe.html">Recipes</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>University Malaysia Terengganu,Kuala Lumpur, Sabah,Malaysia</p>
+                    <p><i class="fas fa-phone"></i>+(60) 13-4567-9999</p>
+                    <p><i class="fas fa-envelope"></i> hello@snakify.com</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Snakify. All rights reserved. Designed for students, by food lovers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="recipe-detail.js"></script>
+</body>
+</html>
